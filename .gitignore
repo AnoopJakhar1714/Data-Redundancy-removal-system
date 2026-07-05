@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Database
+scan_history.db
+
+# Firebase Secret Key
+data-redundancy-cloud-firebase-adminsdk-*.json
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
